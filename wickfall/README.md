@@ -21,7 +21,7 @@ a daily run with the same map for everyone, and difficulty levels 0 to 5.
     lune run tests/e2e.luau 3                  # full games through the real server and client scripts, in a mock Roblox
     python art/build.py export                 # rebuild the models (needs Blender's bpy module)
     python tools/publish.py kit <userId>       # upload the models
-    python tools/publish.py place <universeId> <placeId>
+    python tools/publish.py place <placeId>
 
 `tests/e2e.luau` does not simulate physics, rendering or frame rate. Until the model kit is uploaded, the game draws
 every model from simple built-in shapes.
