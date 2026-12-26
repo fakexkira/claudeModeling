@@ -1,0 +1,15 @@
+{
+  "name": "Wickfall",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": { "Shared": { "$path": "src/shared" } },
+    "ServerScriptService": { "Server": { "$path": "src/server" } },
+    "StarterPlayer": {
+      "$properties": { "CameraMaxZoomDistance": 40 },
+      "StarterPlayerScripts": { "Client": { "$path": "src/client" } }
+    },
+    "Players": { "$properties": { "CharacterAutoLoads": true, "RespawnTime": 1 } },
+    "Lighting": { "$properties": { "Ambient": [0.16,0.24,0.29], "OutdoorAmbient": [0.12,0.2,0.25], "Brightness": 1, "ClockTime": 0, "FogColor": [0.02,0.07,0.09], "FogEnd": 220, "GlobalShadows": true, "Technology": "ShadowMap" } },
+    "Workspace": { "$properties": { "StreamingEnabled": false, "FallenPartsDestroyHeight": -500 } }
+  }
+}
